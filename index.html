@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roshan Bhatta</title>
 <meta name="description" content="Roshan Bhatta, software engineering student working on machine learning and deep learning.">
+<link rel="icon" type="image/png" href="assests/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -184,7 +185,7 @@ a.org:hover h3{color:var(--accent)}
 
 <script>
 /* ============ EDIT ONLY THIS BLOCK TO UPDATE YOUR SITE ============ */
-const interests = ["Machine Learning", "Deep Learning", "Data Science", "Mathematics"];
+const interests = ["Machine Learning", "Deep Learning", "Data Science", "Mathematics","LLM Security", "NLP", "Computer Vision", "Rust Programming", "AI/ML Research"];
 
 const quote = "Teaching computers to be smarter than me, and you too.";
 
@@ -202,13 +203,30 @@ const affiliations = [
 const projects = [
   { title: "Adaptive Normalization Neural Style Transfer", desc: "Stylo:A neural style transfer project using adaptive normalization techniques.",
     tags: ["Machine Learning", "Deep Learning","PyTorch"], img: "assests/project/adin.jpg", link: "https://github.com/rosbha/Stylo" },
+
   { title:"Attention is All You Need", desc:"A PyTorch implementation of the transformer model for toy number reversal.",
     tags:["Deep Learning", "PyTorch"], img:"assests/project/transformer.webp", link:"https://github.com/rosbha/Transformer"},
   { title: "Semantic Screenshoot Organizer", desc: "An multi model deep learning project that organizes screenshots based on their content and context and retrives them based on user query.",
     tags: ["Python", "PyTorch"], img: "assests/project/semantic.jpg", link: "https://github.com/rosbha/IRS" },
   { title: "Contrastive Learning for Romanized Nepali Sentiment Analysis", desc: "A contrastive learning based fine-tuning approach for romanized nepali sentiment analysis.",
     tags: ["Contrastive Learning","Fine-tuning","PyTorch","NLP"], img: "assests/project/sentiment.webp", link: "https://github.com/rosbha/contrastive-romanized-nepali-sa" },
+  { title: "Private-GPT", desc: "A private, local implementation of RAG for secure document processing and querying. Runs entirely locally using Ollama.",
+    tags: ["LangChain", "Ollama", "FastAPI", "ChromaDB"], img: "assests/project/chatbot.jpeg", link: "https://github.com/rosbha/Private-GPT"
+    },
+    { title: "Trackit", desc: "A privacy-first browser extension to track your browsing habits, set productivity goals, and stay focused with Focus Mode. Everything stays on your device, with no AI and no cloud syncing.",
+    tags: ["JavaScript", "Chrome Extension", "Manifest V3"], img: "assests/project/trackit.png", link: "https://github.com/rosbha/Trackit"
+    },
+
+{
+  title: "Rust HTTP Server",
+  desc: "A multithreaded HTTP server built from scratch in Rust, featuring TCP connection handling, HTTP request parsing, response generation, and a custom thread pool for concurrent request processing. Implements graceful shutdown and controlled worker management using Rust's ownership and concurrency model.",
+  tags: ["Rust", "TCP/IP", "HTTP", "Multithreading", "Concurrency"],
+  img: "assests/project/server.png",
+  link: "https://github.com/rosbha/rust>"
+}
+
 ];
+
 
 
 const connect = [
